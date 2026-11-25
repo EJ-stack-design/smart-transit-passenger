@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "219051793839",
+    "project_id": "smart-transit-1ce14",
+    "storage_bucket": "smart-transit-1ce14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219051793839:android:df9e35c8a439c60d02a35a",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDMKYTczc032CGGCAlcfCGWysZjhhHKJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219051793839:android:1e8dd04a91e0da3802a35a",
+        "android_client_info": {
+          "package_name": "com.smarttransit.passenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDMKYTczc032CGGCAlcfCGWysZjhhHKJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
