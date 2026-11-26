@@ -6,6 +6,10 @@
 	<string>Smart Transit uses your location to show your position and help provide accurate commuter vehicle tracking.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
 	<string>Smart Transit uses your location to show your position and help provide accurate commuter vehicle tracking.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+       <string>location</string>
+	</array>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>

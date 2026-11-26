@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -268,11 +269,22 @@ class _HomeScreenState extends State<HomeScreen> {
   void _startPositionStream() {
     if (positionSubscription != null) return;
 
+    final LocationSettings locationSettings =
+        defaultTargetPlatform == TargetPlatform.iOS
+            ? AppleSettings(
+                accuracy: LocationAccuracy.high,
+                distanceFilter: 5,
+                allowBackgroundLocationUpdates: true,
+                showBackgroundLocationIndicator: true,
+                pauseLocationUpdatesAutomatically: false,
+              )
+            : const LocationSettings(
+                accuracy: LocationAccuracy.high,
+                distanceFilter: 5,
+              );
+
     positionSubscription = Geolocator.getPositionStream(
-      locationSettings: const LocationSettings(
-        accuracy: LocationAccuracy.high,
-        distanceFilter: 5,
-      ),
+      locationSettings: locationSettings,
     ).listen(
       _handlePosition,
       onError: (Object error) {
